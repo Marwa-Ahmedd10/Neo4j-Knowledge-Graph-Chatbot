@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.6.0">
+  <diagram name="Page-1" id="-4eIEprGhjQSs0AH58Q7">
+    <mxGraphModel dx="946" dy="644" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tkKeYBzi36FL0V1bCzCf-4" edge="1" parent="1" source="tkKeYBzi36FL0V1bCzCf-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="tkKeYBzi36FL0V1bCzCf-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tkKeYBzi36FL0V1bCzCf-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="400" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tkKeYBzi36FL0V1bCzCf-10" edge="1" parent="1" source="tkKeYBzi36FL0V1bCzCf-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="tkKeYBzi36FL0V1bCzCf-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tkKeYBzi36FL0V1bCzCf-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="chat interface&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="355" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="tkKeYBzi36FL0V1bCzCf-11" edge="1" parent="1" source="tkKeYBzi36FL0V1bCzCf-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="tkKeYBzi36FL0V1bCzCf-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tkKeYBzi36FL0V1bCzCf-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="agent&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="355" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="tkKeYBzi36FL0V1bCzCf-12" edge="1" parent="1" source="tkKeYBzi36FL0V1bCzCf-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="tkKeYBzi36FL0V1bCzCf-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tkKeYBzi36FL0V1bCzCf-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="LLM" vertex="1">
+          <mxGeometry height="60" width="120" x="355" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="tkKeYBzi36FL0V1bCzCf-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Neo4j Connection" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="tkKeYBzi36FL0V1bCzCf-8" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="Database" vertex="1">
+          <mxGeometry height="100" width="165" x="327.5" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="tkKeYBzi36FL0V1bCzCf-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Response" vertex="1">
+          <mxGeometry height="60" width="120" x="290" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="tkKeYBzi36FL0V1bCzCf-13" edge="1" parent="1" source="tkKeYBzi36FL0V1bCzCf-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="tkKeYBzi36FL0V1bCzCf-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
