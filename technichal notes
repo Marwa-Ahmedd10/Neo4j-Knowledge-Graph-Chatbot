@@ -1,0 +1,13 @@
+Neo4j-Knowledge-Graph-Chatbot
+The Neo4j chatbot allows users to create and explore relationships between entities using natural language.
+How it works :
+1-User submits a natural language statement.
+2-The system sends the request to the LLM.
+3-The LLM generates a Cypher query.
+4-The query is executed in Neo4j.
+5-The graph database stores or retrieves relationships.
+6-Results are returned and formatted as a response.
+
+tools used :
+lngchain /  langrapgh  / groq / neo4j graph database.
+
